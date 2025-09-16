@@ -1,0 +1,28 @@
+<div>
+  <h2>Apólice de Seguro</h2>
+  <div class="row">
+    <div class="col-md-3">
+      <label>Nome Segurado:</label>
+      <input [(ngModel)]="nome" placeholder="Joãozinho">
+    </div>
+    <div class="col-md-3">
+      <label>Sexo:</label>
+      <br>
+      <select [(ngModel)]="sexo">
+        <option value="M">Masculino</option>
+        <option value="F">Feminino</option>
+      </select>
+    </div>
+    <div class="col-md-3">
+      <label>Idade: </label>
+      <br>
+      <input type="number" [(ngModel)]="idade" placeholder="Idade">
+    </div>
+    <div class="col-md-3">
+      <label>Tabela Fipe:</label>
+      <input type="number" [(ngModel)]="valor" placeholder="Valor do Automóvel">
+    </div>
+  </div>
+  <button (click)="calcular()">Calcular</button>
+  <p>{{resultado}}</p>
+</div>

@@ -1,0 +1,13 @@
+<div>
+    <h2>Calculadora de IMC</h2>
+    <div class="row">
+        <div class="col-md-4">
+            <input type="number" [(ngModel)]="peso" placeholder="Peso (kg)">
+        </div>
+        <div class="col-md-4">
+            <input type="number" [(ngModel)]="altura" placeholder="Altura (m)">
+        </div>
+    </div>
+    <button (click)="calcular()">Calcular</button>
+    <p>{{resultado}}</p>
+</div>
